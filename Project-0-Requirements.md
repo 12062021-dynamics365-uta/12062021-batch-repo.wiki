@@ -4,7 +4,7 @@ You are in charge of building a console-based Store Application.
 
 ## Presentation
 
-- you will be presenting on December 23, 2021
+- you will be presenting on December 27, 2021
 - you are expected to present at least the MVP requirements
 
 ## Technology Stack
