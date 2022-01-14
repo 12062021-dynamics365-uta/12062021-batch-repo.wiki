@@ -1,0 +1,36 @@
+# Leave Management System App(Due January 28th)
+* Secure Sign in
+* Secure Register
+* * First name
+* * Last Name
+* * Date of Birth
+* * Position
+* * HomeAddress
+* * Work Address
+* * Phone number
+* * Email
+* * Department(has minimum 2 positions)
+* * Personal LinkedIn URL.
+* * Headshot (image or the employee) with option to take a picture with the user's computer camera.
+* Request days off
+* Logo for the business on every page.
+* Click the logo to go home.
+* Request time off page has a dropdown list of supervisors that the employee can choose from.
+* * The chosen supervisor will get an email on submission of the time off request.
+* Input validation on all fields throughout the app.
+* Date ranges for asking time off.
+* Reasons for time off request (vacation/PTO, bereavement, non-paid time off, sick, etc)
+* Time off calculator that adds a metered amount of time per day and is updated every time it’s accessed.
+* List of (at least) 4 different departments
+* * Customers service, 
+* * Sales
+* * Managers
+* * Human Resources
+* Departments have different vacation calculators (ex.managers get 3 wks/yr but Customer service representatives get 2 wks/yr.)
+* The whole site should have consistent styling and colors between all pages and be Aesthetically attractive.
+* Secure User Logout option that reroutes back to the login screen.
+* Admin access that allows the manager to search for an employee by name or any other field and get a clickable list to take the manager to the employees profile.
+* The search feather will have dynamic filtration of the results.
+* Admin access has a page for pending approvals.
+* Admin access has a list of subordinates and their status (on sick leave, vacation, active (not on leave), etc)
+* (stretch goal for extra points) The email sent to the manager has a link to approve the request.
