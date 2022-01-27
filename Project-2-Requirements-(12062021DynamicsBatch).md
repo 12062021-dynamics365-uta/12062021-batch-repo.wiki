@@ -5,10 +5,10 @@ This application will be very similar in functionality to your P0.
 
 ## Presentation
 * You will be presenting on February 11th, 2022
-* You will create a project proposal document to Mark/Deepti that includes:
-** a user interaction diagram, 
-** a summary of what the site will offer, 
-** Entity/Relationship diagram for the Db.
+* Your team (assigned by Mark/Deepti) will turn in a project proposal document to Mark/Deepti that includes:
+* * a user interaction diagram, 
+* * a summary of what the site will offer, 
+* * Entity/Relationship diagram for the Db.
 
 ## Technology Stack
 * Dynamics365 Model-Driven App
