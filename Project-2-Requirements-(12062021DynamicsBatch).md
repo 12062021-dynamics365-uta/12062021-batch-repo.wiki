@@ -1,6 +1,5 @@
 # P2 - Store Application
-
-You are in charge of building a Dynamics365 Model-Driven Store Application.
+Your team in charge of building a Dynamics365 Model-Driven Store Application.
 This application will be very similar in functionality to your P0.
 
 ## Presentation
