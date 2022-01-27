@@ -18,6 +18,19 @@ You are in charge of building a Dynamics365 Model-Driven Store Application.
 - P3?Customer can register a new account (with names, address, date of birth, phone number, email, profile image, username, password)
 - P3?Customer can log in using the username and password created at registration
 - The app will have admin and customer access levels.
+- The application will "Standard Business Rules" best practices.
+
+***
+
+### Admin Access functionality
+* add product
+* edit price, description, related products, product hierarchy, image, 
+* create product catalog
+* access all customer information to add, edit, or delete all fields. 
+
+***
+### Customer Access Functionality
+* 
 - a user should be able to view a list of store locations and select one
 - a customer should be able to view available products to purchase at that store
 - a customer should be able to purchase at least 1 product
