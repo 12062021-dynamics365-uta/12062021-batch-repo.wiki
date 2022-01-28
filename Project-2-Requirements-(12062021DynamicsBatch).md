@@ -17,7 +17,7 @@ This application will be very similar in functionality to your P0.
 * * Email the proposal in PDF form to mark.moore@revature.com.
 
 ## Technology Stack
-* Dynamics365 Model-Driven App
+* Dynamics365 Power Apps Model-Driven App
 * DataVerse
 
 ***
