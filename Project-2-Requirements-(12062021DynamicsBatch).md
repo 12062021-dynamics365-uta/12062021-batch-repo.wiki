@@ -15,6 +15,7 @@ This application will be very similar in functionality to your P0.
 * * Then your team leader will resubmit. 
 * * The proposal is due by Wednesday, February 2nd, 5pm, but I will review it ASAP before then so you can get started.
 * * Email the proposal in PDF form to mark.moore@revature.com.
+* * Include a link to a GoogleDoc or Word doc online that your team collaborates on. I have leave comments there.
 
 ## Technology Stack
 * Dynamics365 Power Apps Model-Driven App
