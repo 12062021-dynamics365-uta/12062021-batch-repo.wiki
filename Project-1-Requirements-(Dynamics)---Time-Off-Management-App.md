@@ -18,8 +18,6 @@ There will be a manager login that will allow people previously registered as ma
 * After registering, the user is taken to their profile page other options are available.
 All profile pages include the users image.
 * After registering, the user is taken to their profile page other options are available.
-All profile pages include the users image.
-* After registering, the user is taken to their profile page other options are available.
 * All profile pages include the users image.
 * Request days off
 * Logo for the business on every page.
