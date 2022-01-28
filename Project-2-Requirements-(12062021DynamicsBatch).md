@@ -1,13 +1,16 @@
 # P2 - Store Application
-Your team in charge of building a Dynamics365 Model-Driven Store Application.
+Your team is in charge of building a Dynamics365 Model-Driven Store Application.
 This application will be very similar in functionality to your P0.
 
 ## Presentation
 * You will be presenting on February 11th, 2022
-* Your team (assigned by Mark/Deepti) will turn in a project proposal document to Mark/Deepti that includes:
-* * a user interaction diagram, 
-* * a summary of what the site will offer, 
-* * Entity/Relationship diagram for the Db.
+* Your team (assigned by Mark/Deepti) will 
+* * choose a team leader 
+* * turn in a project proposal document to Mark/Deepti that includes:
+* * * a user interaction diagram, 
+* * * a detailed paragraph summarizing what the site will offer, 
+* * * Entity/Relationship diagram of the planned Db.
+* * We understand that these may change as you move through development. We will review the proposal and suggest changes to make the site and Db better. Then your team leader will resubmit.
 
 ## Technology Stack
 * Dynamics365 Model-Driven App
