@@ -15,8 +15,9 @@ There will be a manager login that will allow people previously registered as ma
 * * Department(has minimum 2 predefined positions)
 * * Personal LinkedIn URL.
 * * Headshot (image or the employee) with option to take a picture with the user's computer camera.
-* After registering, the user is taken to their profile page other options are available.
-All profile pages include the users image.
+* After registering, the user is taken to their profile page other options are available, like edit profile, request time off, etc.
+* All profile pages include the users image.
+* User can edit their profile data and it persists to SharePoint.
 * After registering, the user is taken to their profile page other options are available.
 * All profile pages include the users image.
 * Request days off
