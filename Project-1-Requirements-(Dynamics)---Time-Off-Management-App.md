@@ -27,13 +27,17 @@ All profile pages include the users image.
 * Input validation on all fields throughout the app.
 * Date ranges for asking time off.
 * Reasons for time off request (vacation/PTO, bereavement, non-paid time off, sick, etc.)
-* Time off calculator that adds a metered amount of time per day and is updated every time it’s accessed.
+* Time off calculator: 
+* * that adds a METERED amount of time per day to the individual employee 
+* * based on department and employment date
+* * is updated/recalculated every time it’s accessed.
+* * You may need to seed employment dates to a date in the past for demonstration purposes.
+* Departments have different vacation calculators (ex. managers get 3 wks./yr but Customer service representatives get 2 wks./yr.)
 * List of (at least) 4 different departments:
 * * Customers Service
 * * Sales
 * * Managers
 * * Human Resources
-* Departments have different vacation calculators (ex. managers get 3 wks./yr but Customer service representatives get 2 wks./yr.)
 * The whole site should have consistent styling and colors between all pages and be Aesthetically attractive.
 * Secure User Logout option that reroutes back to the login screen.
 * Admin access that allows the manager to search for an employee by name or any other field and get a clickable list to take the manager to the employees profile.
