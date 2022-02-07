@@ -73,6 +73,7 @@ During inspection, PowerApps solution provides a standard checklist mentioning v
 * inspect from outside
 * inspect the signage
 * inspect from inside
+
 Inspectors can fill the checklist and log the issues in case any, found during the inspections. Users can even take a picture about the actual issue and mention the notes about the same.
 Above functionality is for field inspectors, this data can be saved in SharePoint or any other business application as per the  current application landscape. This data is further analyzed and  Based on the issue types and location, the issue is assigned to the service agent for resolution.
 The service agent can see the issues in his app assigned to him,  can locate the ATM , fix the issue, can add notes and close the issue.
