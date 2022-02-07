@@ -42,7 +42,7 @@ P3 Project Requirements
 * Create and customize dashboard
 * Create BPFs
 
-#Marketing  
+# Marketing  
 * Create and customize entities
 * * Including all the standard details of the customer.
 * * Store all info in Dataverse in related tables
@@ -66,7 +66,7 @@ P3 Project Requirements
  
 ***
 
-#Scenario#1: 
+# Scenario#1: 
 Banks have to manage their ATMs spread across the cities/states etc. These ATMs need to be monitored and checked on a regular basis.
 Whenever ATMs get vandalized or damaged, it should be reported immediately and fixed. As a process, Banks schedule inspection audits for all ATMs. PowerApps solutions help the inspectors with a list of ATMs, they can find any specific ATM or find the ATMs near their location. Once located, they can start inspecting it.
 During inspection, PowerApps solution provides a standard checklist mentioning various types of inspections such as
@@ -80,7 +80,7 @@ If we need any analysis about the issues , we can even use PowerBI and show the 
 
 ***
 
-#Scenario#2: 
+# Scenario#2: 
 Banks have many visitors everyday, their appointments are to be managed.
 The bank will have a Sales strategy to offer specialty loans, credit cards, benefits for account holders, benefits for opening new accounts, etc.
 Every bank has customers visiting for various services. Bankers/ Customer care representatives are to be assigned to these customers to address their requirements. This can be accomplished by PowerApps.  PowerApps can be integrated to Dynamics CRM where customer information is stored and as someone visits the bank,  customer case representative can see complete profile of the visitor. List of Bankers would be displayed with available slots and area of specialization.
