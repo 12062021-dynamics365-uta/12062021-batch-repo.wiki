@@ -74,13 +74,13 @@ During inspection, PowerApps solution provides a standard checklist mentioning v
 * inspect the signage
 * inspect from inside
 Inspectors can fill the checklist and log the issues in case any, found during the inspections. Users can even take a picture about the actual issue and mention the notes about the same.
-Above functionality is for field inspectors, this data can be saved in SharePoint or any other business application as per the  current application landscape. This data is further analysed and  Based on the issue types and location, the issue is assigned to the service agent for resolution.
+Above functionality is for field inspectors, this data can be saved in SharePoint or any other business application as per the  current application landscape. This data is further analyzed and  Based on the issue types and location, the issue is assigned to the service agent for resolution.
 The service agent can see the issues in his app assigned to him,  can locate the ATM , fix the issue, can add notes and close the issue.
 If we need any analysis about the issues , we can even use PowerBI and show the analysis on PowerApps. This analysis can help the bank in various ways such as to identify the areas where vandalism is more and take precautionary measures
 
 ***
 
-# Scenario#2: 
+# Scenario #2: 
 Banks have many visitors everyday, their appointments are to be managed.
 The bank will have a Sales strategy to offer specialty loans, credit cards, benefits for account holders, benefits for opening new accounts, etc.
 Every bank has customers visiting for various services. Bankers/ Customer care representatives are to be assigned to these customers to address their requirements. This can be accomplished by PowerApps.  PowerApps can be integrated to Dynamics CRM where customer information is stored and as someone visits the bank,  customer case representative can see complete profile of the visitor. List of Bankers would be displayed with available slots and area of specialization.
