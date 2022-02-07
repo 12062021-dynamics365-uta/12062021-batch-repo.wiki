@@ -67,22 +67,23 @@ P3 Project Requirements
 ***
 
 # Scenario #1: 
-Banks have to manage their ATMs spread across the cities/states etc. These ATMs need to be monitored and checked on a regular basis.
-Whenever ATMs get vandalized or damaged, it should be reported immediately and fixed. As a process, Banks schedule inspection audits for all ATMs. PowerApps solutions help the inspectors with a list of ATMs, they can find any specific ATM or find the ATMs near their location. Once located, they can start inspecting it.
-During inspection, PowerApps solution provides a standard checklist mentioning various types of inspections such as
+Banks have to manage their ATMs spread across the cities, states, etc. These ATMs need to be monitored and checked on a regular basis.
+Whenever ATMs get vandalized or damaged, it should be reported immediately and fixed. As a standard, banks schedule inspection for all ATMs. PowerApps solutions help the inspectors with a list of ATMs. Inspectors can find any specific ATM or find the ATMs near their current location. Once located, they can start inspecting the ATM.
+During inspection, PowerApps provides a standard checklist mentioning various steps in the inspections such as
+
 * inspect from outside
 * inspect the signage
 * inspect from inside
 
-Inspectors can fill the checklist and log the issues in case any, found during the inspections. Users can even take a picture about the actual issue and mention the notes about the same.
-Above functionality is for field inspectors, this data can be saved in SharePoint or any other business application as per the  current application landscape. This data is further analyzed and  Based on the issue types and location, the issue is assigned to the service agent for resolution.
-The service agent can see the issues in his app assigned to him,  can locate the ATM , fix the issue, can add notes and close the issue.
-If we need any analysis about the issues , we can even use PowerBI and show the analysis on PowerApps. This analysis can help the bank in various ways such as to identify the areas where vandalism is more and take precautionary measures
+Inspectors fill the checklist and log any issues found. Users can even take a picture of the actual issue and mention it in the notes.
+The above functionality is for field inspectors, this data can be saved in SharePoint or any other business application as per the current application environment. This data is further analyzed and, based on the issue types and location, the issue is assigned to the service agent for resolution.
+Within the app, the service agent can see the issues assigned to him, can locate the ATM, fix the issue, can add notes and close the issue.
+If a analysis is needed for the case, we can even use PowerBI and show the analysis on PowerApps. This analysis can help the bank in various ways such as to identify the areas where vandalism is more common and take precautionary measures.
 
 ***
 
 # Scenario #2: 
-Banks have many visitors everyday, their appointments are to be managed.
+Banks have many visitors everyday, their appointments need to be managed.
 The bank will have a Sales strategy to offer specialty loans, credit cards, benefits for account holders, benefits for opening new accounts, etc.
-Every bank has customers visiting for various services. Bankers/ Customer care representatives are to be assigned to these customers to address their requirements. This can be accomplished by PowerApps.  PowerApps can be integrated to Dynamics CRM where customer information is stored and as someone visits the bank,  customer case representative can see complete profile of the visitor. List of Bankers would be displayed with available slots and area of specialization.
-Based on this information, the appropriate banker can be assigned to the  visitor and both would be informed about the appointment schedule and basic details. A visitor would receive SMS as well about the timing and reminder. Bank Account Rep would receive a notification as well. This would help banks to achieve a higher customer satisfaction when they visit to the bank.
+Every bank has customers visiting for various services. Bankers and Customer care representatives are assigned to these customers to address their needs. This can be accomplished with PowerApps. PowerApps can be integrated with Dynamics CRM where customer information is stored and when someone visits the bank, customer care representative can see the complete profile of the visitor. A list of Bankers would be displayed with time slots available and areas of specialization.
+Based on this information, the appropriate banker can be assigned to the visitor and both would be informed of the appointment schedule and basic details. A visitor would receive an SMS message about the appointment time with a reminder. A bank account rep would receive a notification as well. This would help banks to achieve a higher customer satisfaction rate when they visit the bank.
