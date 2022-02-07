@@ -66,13 +66,13 @@ P3 Project Requirements
  
 ***
 
-# Scenario#1: 
+# Scenario #1: 
 Banks have to manage their ATMs spread across the cities/states etc. These ATMs need to be monitored and checked on a regular basis.
 Whenever ATMs get vandalized or damaged, it should be reported immediately and fixed. As a process, Banks schedule inspection audits for all ATMs. PowerApps solutions help the inspectors with a list of ATMs, they can find any specific ATM or find the ATMs near their location. Once located, they can start inspecting it.
 During inspection, PowerApps solution provides a standard checklist mentioning various types of inspections such as
-inspect from outside
-inspect the signage
-inspect from inside
+* inspect from outside
+* inspect the signage
+* inspect from inside
 Inspectors can fill the checklist and log the issues in case any, found during the inspections. Users can even take a picture about the actual issue and mention the notes about the same.
 Above functionality is for field inspectors, this data can be saved in SharePoint or any other business application as per the  current application landscape. This data is further analysed and  Based on the issue types and location, the issue is assigned to the service agent for resolution.
 The service agent can see the issues in his app assigned to him,  can locate the ATM , fix the issue, can add notes and close the issue.
